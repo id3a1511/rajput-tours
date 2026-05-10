@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+/* Rajasthani palette: indigo (Neel / Blue City), kesari (saffron), rani pink (bandhani), sand (Thar marble) */
+@theme {
+  --font-display: 'Yatra One', ui-serif, Georgia, serif;
+  --font-body: 'Mukta', 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
+
+  --color-royal-maroon: #1c3558;
+  --color-royal-maroon-dark: #12243d;
+  --color-royal-gold: #e8892c;
+  --color-royal-gold-muted: #d67a1f;
+  --color-royal-cream: #faf4ea;
+
+  --color-rajasthani-rani: #b84d63;
+  --color-rajasthani-saffron: #f59e0b;
+  --color-rajasthani-sand-deep: #ebe1d4;
+  --color-rajasthani-ink: #2c1810;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-rajasthani-ink);
+  background-color: var(--color-royal-cream);
+}
+
+/* Subtle leheriya-inspired diagonal wash */
+.rajasthani-page-bg {
+  background-image:
+    repeating-linear-gradient(
+      -18deg,
+      transparent,
+      transparent 28px,
+      rgba(28, 53, 88, 0.025) 28px,
+      rgba(28, 53, 88, 0.025) 29px
+    ),
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(232, 137, 44, 0.09), transparent 50%),
+    radial-gradient(ellipse 80% 50% at 100% 50%, rgba(28, 53, 88, 0.06), transparent 45%),
+    radial-gradient(ellipse 60% 40% at 0% 80%, rgba(184, 77, 99, 0.05), transparent 50%),
+    linear-gradient(180deg, var(--color-royal-cream) 0%, var(--color-rajasthani-sand-deep) 100%);
+}
+
+/* Bandhani dots — very light overlay for section depth */
+.rajasthani-dots {
+  background-image: radial-gradient(
+    circle,
+    rgba(28, 53, 88, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 14px 14px;
+}
+
+/* Jharokha-style double rule for headings */
+.rajasthani-frame {
+  border: 2px solid rgba(232, 137, 44, 0.35);
+  outline: 1px solid rgba(28, 53, 88, 0.2);
+  outline-offset: 4px;
+}
